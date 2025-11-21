@@ -1,0 +1,25 @@
+<%- include("partials/header") -%>
+
+    <h1>Home</h1>
+
+    <p>
+        <%= home %>
+    </p>
+
+    <% for(var i=0 ; i<journals.length; i++){ %>
+
+        <h3>
+            <%= journals[i].title %>
+        </h3>
+
+        <p>
+            <%= journals[i].content.substring(0,100)+"..." %>
+        </p>
+        <h4 style="display:inline"><a href="/post/<%=journals[i].title%>">Read More</a></h4>
+
+
+
+                    <% } %>
+
+
+                    <%- include("partials/footer") -%>
